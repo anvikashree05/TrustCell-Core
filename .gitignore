@@ -1,0 +1,47 @@
+
+# Python generated files
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Sensitive configuration
+.env
+.env.*
+.streamlit/secrets.toml
+*.pem
+*.key
+
+# NASA datasets and trained models
+B0005_features*.csv
+B0006*.csv
+B0007*.csv
+trustcell_ensemble.joblib
+trustcell_replay_data.csv
+trustcell_config.json
+
+# Generated telemetry
+latest_telemetry.json
+telemetry_history.csv
+live_dual_battery_history.csv
+
+# Backup files and archives
+*.zip
+app_before_*.txt
+app_recovery_backup.txt
+receiver_live_batteries_backup.py
+trustcell_file_list.txt
+
+# Unidentified entries - pending review
+/.py
+/dir
+/python
+
+# Editor and system files
+.vscode/
+.DS_Store
+Thumbs.db
