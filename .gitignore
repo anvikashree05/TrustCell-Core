@@ -45,3 +45,5 @@ trustcell_file_list.txt
 .vscode/
 .DS_Store
 Thumbs.db
+
+/live_dashboard.py
