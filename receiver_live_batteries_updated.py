@@ -10,8 +10,8 @@ BASE_DIR = Path(__file__).resolve().parent
 OUTPUT_FILE = BASE_DIR / 'latest_telemetry.json'
 BROKER = 'broker.hivemq.com'
 PORT = 1883
-TOPIC = 'trustcell/479288776406980609/telemetry'
-BATTERY_STATE_TOPIC = 'trustcell/479288776406980609/battery_state'
+TOPIC = 'trustcell/483299613273694209/telemetry'
+BATTERY_STATE_TOPIC = 'trustcell/483299613273694209/battery_state'
 CSV_FIELDS = [
     'timestamp', 'temperature_C', 'voltage_V', 'current_A',
     'SoC_percent', 'SoH_percent', 'status', 'source',
@@ -76,7 +76,7 @@ def on_message(client, userdata, message):
 
 client = mqtt.Client(
     callback_api_version=mqtt.CallbackAPIVersion.VERSION2,
-    client_id='TrustCellLiveBatteryReceiver'
+    client_id='TrustCellCloudBatteryReceiver'
 )
 client.on_connect = on_connect
 client.on_message = on_message

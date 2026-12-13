@@ -26,11 +26,11 @@ MQTT_BROKER = "broker.hivemq.com"
 MQTT_PORT = 1883
 
 RESET_COMMAND_TOPIC = (
-    "trustcell/479288776406980609/reset_command"
+    "trustcell/483299613273694209/reset_command"
 )
 
 RESET_RESULT_TOPIC = (
-    "trustcell/479288776406980609/reset_result"
+    "trustcell/483299613273694209/reset_result"
 )
 
 MOCHA = "#6F4E37"
